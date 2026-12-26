@@ -1,0 +1,18 @@
+# Streamlit secrets (keeps your Supabase keys private)
+.streamlit/secrets.toml
+
+# Raw dataset folder (exceeds GitHub's 100 MB file limit)
+data/
+
+# Python cache & environment files
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+.venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
